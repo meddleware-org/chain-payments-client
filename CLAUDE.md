@@ -43,7 +43,7 @@ Every file has a header and every declaration a TSDoc comment (private declarati
 
 - The audit: [`docs/audit/chain-payments-client-audit.md`](docs/audit/chain-payments-client-audit.md).
 - How to propose a change: [`CONTRIBUTING.md`](CONTRIBUTING.md).
-- Consumers: `chain-payments-kit` (peer `^0.0.1`, dev `0.0.1`) and `link-in-bio-ui` (`^0.0.1`). The signing service: `chain-payments-service`; the Move package this builds calls for: `chain-payments-sui`.
+- Consumers: `chain-payments-kit` (a peer range and an exact dev pin) and `link-in-bio-ui` (ranges are in their own `package.json`). The signing service: `chain-payments-service`; the Move package this builds calls for: `chain-payments-sui`.
 
 ## Interoperability
 

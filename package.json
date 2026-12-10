@@ -1,6 +1,6 @@
 {
   "name": "@meddleware/chain-payments-client",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "TypeScript SDK for Chain Payments: the checkout session API and per-chain payment transaction builders (Sui first).",
   "license": "0BSD",
   "repository": {
@@ -38,7 +38,7 @@
     "lint": "npm run lint:js"
   },
   "peerDependencies": {
-    "@mysten/sui": "^2.35.0"
+    "@mysten/sui": "^3.0.0"
   },
   "peerDependenciesMeta": {
     "@mysten/sui": {
@@ -46,7 +46,7 @@
     }
   },
   "devDependencies": {
-    "@mysten/sui": "^2.39.1",
+    "@mysten/sui": "^3.1.1",
     "@types/node": "~26.6.5",
     "eslint": "^10.11.0",
     "jiti": "^2.7.0",

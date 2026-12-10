@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+### Changed
+
+- Peer dependency `@mysten/sui` is `^3.0.0` (it was `^2.35.0`); tested on 3.1.2. A breaking change for consumers, who move together (FU-0229, D169); no source change was needed (type-check, 9 tests, build and lint pass).
+
+- `package-lock.json`: minimatch 11.0.12 (the low advisory GHSA-3924-r96c-gp9w covered 11.0.6 to 11.0.9); `npm audit` reports 0 vulnerabilities.
+
+## [Unreleased]
+
+## [0.0.3] - 2026-12-10
+
 ## [0.0.2] - 2026-11-27
 
 - Documentation: every file is annotated line by line and has a header; added `CONTRIBUTING.md`; README Development section; CLAUDE.md Gotchas and Related; `SECURITY.md` now says the package id is
